@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Talent Market Scout AI Agent
 
 A human-in-the-loop AI agent built with **LangGraph**, **LangChain**, **Google Gemini**, and the **Adzuna Jobs API**. Given a hiring request (role, location, optional details), it clarifies ambiguities when needed, fetches real job postings, runs deterministic salary/skill analysis, and produces an evidence-backed market brief in JSON and Markdown.
@@ -241,3 +242,6 @@ python -m src.tools.jobs_api
 python main.py --query "Data Analyst, Bangalore"
 python main.py --query "Engineer, Texas"
 ```
+=======
+# Talent-Market-Scount-Agent
+>>>>>>> 2ab200b97975bfb35f15833b2780c99508c7af24
